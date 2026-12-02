@@ -1,39 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-  <img alt="Wenxi Luo · 罗文希 — AI Product & DevRel" src="./assets/banner-light.svg" width="100%" />
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" /><img alt="Wenxi Luo · 罗文希 — AI Product & DevRel" src="./assets/banner-light.svg" width="100%" /></picture>
 
-<p>
-  <a href="https://luowenxi76-coder.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
-      <img alt="Interactive Portfolio" src="./assets/btn-portfolio-light.svg" height="30" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://luowenxi76-coder.github.io/molipulse.html">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-molipulse-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-molipulse-light.svg" />
-      <img alt="MoliPulse Proof" src="./assets/btn-molipulse-light.svg" height="30" />
-    </picture>
-  </a>&nbsp;
-  <a href="https://github.com/luowenxi76-coder/VoxRadio-public">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-voxradio-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-voxradio-light.svg" />
-      <img alt="VoxRadio-public" src="./assets/btn-voxradio-light.svg" height="30" />
-    </picture>
-  </a>&nbsp;
-  <a href="mailto:1009843439@qq.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
-      <img alt="Email" src="./assets/btn-email-light.svg" height="30" />
-    </picture>
-  </a>
-</p>
+<p><a href="https://luowenxi76-coder.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" /><img alt="Interactive Portfolio" src="./assets/btn-portfolio-light.svg" height="28" /></picture></a> <a href="https://luowenxi76-coder.github.io/molipulse.html"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-molipulse-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-molipulse-light.svg" /><img alt="MoliPulse Proof" src="./assets/btn-molipulse-light.svg" height="28" /></picture></a> <a href="https://github.com/luowenxi76-coder/VoxRadio-public"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-voxradio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-voxradio-light.svg" /><img alt="VoxRadio-public" src="./assets/btn-voxradio-light.svg" height="28" /></picture></a> <a href="mailto:1009843439@qq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" /><img alt="Email" src="./assets/btn-email-light.svg" height="28" /></picture></a></p>
 
 ### Selected Work
 
